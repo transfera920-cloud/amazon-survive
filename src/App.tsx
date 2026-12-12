@@ -8,6 +8,7 @@ import { Section07to10 } from './components/Section07to10.tsx';
 import { CurriculumRelations } from './components/CurriculumRelations.tsx';
 import { KeyTakeaways } from './components/KeyTakeaways.tsx';
 import { Footer } from './components/Footer.tsx';
+import { SummaryField, FaqAuthor } from './components/UpgradeSections.tsx';
 
 export default function App() {
   const [activeSection, setActiveSection] = useState<string>('s1');
@@ -45,9 +46,10 @@ export default function App() {
 
       {/* Hero Section with H1, Subtitle, and Alpine Vector Visual */}
       <Hero />
+      <SummaryField />
 
       {/* Main Educational Article Container */}
-      <main className="flex-1 max-w-5xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+      <main className="flex-1 max-w-5xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 space-y-16">
         {/* Table of Contents Section */}
         <TableOfContents activeId={activeSection} />
 
@@ -68,6 +70,7 @@ export default function App() {
       </main>
 
       {/* Compliant Educational Footer */}
+      <FaqAuthor />
       <Footer />
     </div>
   );
